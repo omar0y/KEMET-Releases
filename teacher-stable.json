@@ -1,0 +1,10 @@
+{
+  "edition": "solo",
+  "appId": "com.kemet.teacher",
+  "updateChannel": "teacher-stable",
+  "version": "1.1.0",
+  "size": 448822359,
+  "sha256": "ab724f7860be11614c6787f3a4050f00ca3a5e19209f9a7052140a230a1150d4",
+  "downloadUrl": "https://github.com/omar0y/KEMET-Releases/releases/download/v1.1.0/KEMET-Teacher-Setup-1.1.0-x64-UNSIGNED-CANDIDATE.exe",
+  "notes": ""
+}

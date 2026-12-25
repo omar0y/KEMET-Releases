@@ -1,0 +1,10 @@
+{
+  "edition": "standard",
+  "appId": "com.kemet.center",
+  "updateChannel": "center-stable",
+  "version": "1.1.0",
+  "size": 448917504,
+  "sha256": "02dd9c184c2c8c0362273c92cb418d4c6b9cf89661f0c7389adae3124e5e26aa",
+  "downloadUrl": "https://github.com/omar0y/KEMET-Releases/releases/download/v1.1.0/KEMET-Center-Setup-1.1.0-x64-UNSIGNED-CANDIDATE.exe",
+  "notes": ""
+}
