@@ -2,10 +2,10 @@
   "edition": "solo",
   "appId": "com.kemet.teacher",
   "updateChannel": "teacher-stable",
-  "version": "1.1.1",
-  "size": 104377056,
-  "sha256": "0036bc815ce49ce2b74e0caf601bd224579d4c88bfd62b97aa3e4b68d6685be7",
-  "downloadUrl": "https://github.com/omar0y/KEMET-Releases/releases/download/v1.1.1/KEMET-Teacher-Update-1.1.1-x64-UNSIGNED-CANDIDATE.exe",
-  "notes": "- التحديثات الجاية بتتسطب بضغطة واحدة من الإعدادات، مع نسخة احتياطية قبلها\n- البرنامج يقبل التحديثات الموقّعة من KEMET بس\n- كلمة مرور المدير الأولى مش بتظهر في شاشة الدخول",
-  "signature": "EehEbLfvls8VcBFsEaVOjQGicwyfuuymIvr9U3+mcY4/0VfadYPThOjh1BGCU2RDSpfk/0e4mjZwy6U9+2mHAg=="
+  "version": "1.1.2",
+  "size": 104377401,
+  "sha256": "bbff0b84f24f012c03db4dc033bd8b753454cadfb6899a74bcd05308185eef4d",
+  "downloadUrl": "https://github.com/omar0y/KEMET-Releases/releases/download/v1.1.2/KEMET-Teacher-Update-1.1.2-x64-UNSIGNED-CANDIDATE.exe",
+  "notes": "- زرار مستقل لصفحة المراجعة المالية لكل دور، من المستخدمين ثم الصلاحيات",
+  "signature": "GRoyo2VvD0lHH67KRMko5ER3o52UELs5j9dQZE15NHdAfq66zqxaWQ5D3MV6pTRFI6xVDIeooGyeXfkgXMkhCQ=="
 }

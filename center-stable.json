@@ -2,10 +2,10 @@
   "edition": "standard",
   "appId": "com.kemet.center",
   "updateChannel": "center-stable",
-  "version": "1.1.1",
-  "size": 104471579,
-  "sha256": "61e3618e374fa306f77529fa0c1a7008902c3a005ea21731285498f56dbac878",
-  "downloadUrl": "https://github.com/omar0y/KEMET-Releases/releases/download/v1.1.1/KEMET-Center-Update-1.1.1-x64-UNSIGNED-CANDIDATE.exe",
-  "notes": "- التحديثات الجاية بتتسطب بضغطة واحدة من الإعدادات، مع نسخة احتياطية قبلها\n- البرنامج يقبل التحديثات الموقّعة من KEMET بس\n- كلمة مرور المدير الأولى مش بتظهر في شاشة الدخول",
-  "signature": "SlEcUewA1IExLcFr+z4sdeelyOH5ebQOypqwxbrljqTcRKebSRX4FSHbo8vSmZiEqBuz9CHMaUKcC9okiN5pCA=="
+  "version": "1.1.2",
+  "size": 104471587,
+  "sha256": "7474e140c0979b9c57eae30134ef41f104af12adf8c9aad541c7749a866aa272",
+  "downloadUrl": "https://github.com/omar0y/KEMET-Releases/releases/download/v1.1.2/KEMET-Center-Update-1.1.2-x64-UNSIGNED-CANDIDATE.exe",
+  "notes": "- زرار مستقل لصفحة المراجعة المالية لكل دور، من المستخدمين ثم الصلاحيات",
+  "signature": "6EIKYribOjNh29ZnE26gF+O7o1/9zxth6yn/53KaqdkhkxDDaTn7ixsMPE0HiCM7Qa2s64mXvJ6025POndpSCQ=="
 }
