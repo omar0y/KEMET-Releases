@@ -1,0 +1,10 @@
+{
+  "product": "kemet-store",
+  "channel": "store-stable",
+  "version": "1.0.7",
+  "size": 99332250,
+  "sha256": "ca9a200351195cbf8bbe2ca51062367f8920760761621dcb71819ef5d9ba82ac",
+  "downloadUrl": "https://github.com/omar0y/KEMET-Releases/releases/download/store-v1.0.7/KEMET-Store-Update-1.0.7.exe",
+  "notes": "- صفحة جديدة للتحديثات في الإعدادات: البرنامج بيدوّر على الإصدار الجديد وينزّله ويسطّبه بضغطة.\n- قبل أي تحديث بتتاخد نسخة احتياطية، وبياناتك زي ما هي.",
+  "signature": "TyNatJAEm7LjepdZaURQ1HS3E1ApCwocu+n8batKS46VKVGGCkg4EVCmOg7yUR6AIFVLY05cCtNpuAgpeN6sAQ=="
+}
