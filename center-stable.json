@@ -2,10 +2,10 @@
   "edition": "standard",
   "appId": "com.kemet.center",
   "updateChannel": "center-stable",
-  "version": "1.1.2",
-  "size": 104471587,
-  "sha256": "7474e140c0979b9c57eae30134ef41f104af12adf8c9aad541c7749a866aa272",
-  "downloadUrl": "https://github.com/omar0y/KEMET-Releases/releases/download/v1.1.2/KEMET-Center-Update-1.1.2-x64-UNSIGNED-CANDIDATE.exe",
-  "notes": "- زرار مستقل لصفحة المراجعة المالية لكل دور، من المستخدمين ثم الصلاحيات",
-  "signature": "6EIKYribOjNh29ZnE26gF+O7o1/9zxth6yn/53KaqdkhkxDDaTn7ixsMPE0HiCM7Qa2s64mXvJ6025POndpSCQ=="
+  "version": "1.1.3",
+  "size": 104478946,
+  "sha256": "a6bd14bd178f9601fd86f29eff50640b798526898bca12373f2f0f38536d2f92",
+  "downloadUrl": "https://github.com/omar0y/KEMET-Releases/releases/download/v1.1.3/KEMET-Center-Update-1.1.3-x64-UNSIGNED-CANDIDATE.exe",
+  "notes": "- استيراد الطلاب من ملف Excel رجع يشتغل، وبيقرأ أسماء الأعمدة بالعربي\n- أوقات سجل النشاط بقت مظبوطة\n- رقم ولي الأمر لازم يكون رقم موبايل صحيح. الأرقام القديمة زي ما هي\n- تسجيل درجات الامتحانات والكويزات بقى محتاج صلاحية التعديل. لو حد من الموظفين مش قادر يسجل درجات، افتحها له من المستخدمين ثم الصلاحيات",
+  "signature": "paUPrkfRrG0L25xnQWK5Arjz1V3eUgbiP5y/cT63Bq9OAgSQyHnu0W/IlXjFSFV+BcPX/2Y5Dcqsy/ttdabwAA=="
 }
